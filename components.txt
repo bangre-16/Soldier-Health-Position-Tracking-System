@@ -1,0 +1,8 @@
+Arduino Uno
+GPS Module (NEO-6M)
+GSM Module (SIM800L/SIM900A)
+Heartbeat Sensor (Pulse Sensor)
+Breadboard
+Jumper Wires
+USB Cable
+Power Supply
